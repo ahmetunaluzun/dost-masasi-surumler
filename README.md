@@ -5,7 +5,7 @@ Dost Masası, arkadaşlarla aynı ağda oynanan kart ve masa oyunları uygulamas
 ## Telefona indirme (Android)
 
 1. Telefondan şu adresi aç: https://github.com/ahmetunaluzun/tayfa-surumler/releases/latest
-2. `Tayfa-0.3.3.apk` dosyasına dokun, indir.
+2. `Tayfa-0.3.4.apk` dosyasına dokun, indir.
 3. Dosyayı açarken Android "bilinmeyen kaynaktan yükleme" izni isteyebilir; izin ver ve kur.
 4. Yeni sürüm çıkınca aynı adresten indirip üstüne kurabilirsin, verilerin korunur.
 
@@ -15,7 +15,7 @@ Paket kimliği: `com.uzunlabs.tayfa`
 
 Burada yalnız kurulum dosyaları (APK) ve `surum.json` bulunur. Kaynak kod ayrı ve gizlidir.
 
-Son sürüm: 0.3.3, SHA-256: `bea157226ca396d61c0544ef59f199c927f2dc8d695c91e8585d2677a678abf7`
+Son sürüm: 0.3.4, SHA-256: `0884bc056dd4ff20ec15bfc61bbd2617de9424375f5bb0265da5a64e23316751`
 
 ## Ses kaynakları
 
