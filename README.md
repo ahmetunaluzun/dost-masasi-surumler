@@ -4,8 +4,8 @@ Dost Masası, arkadaşlarla aynı ağda oynanan kart ve masa oyunları uygulamas
 
 ## Telefona indirme (Android)
 
-1. Telefondan şu adresi aç: https://github.com/ahmetunaluzun/tayfa-surumler/releases/latest
-2. `Tayfa-0.3.4.apk` dosyasına dokun, indir.
+1. Telefondan şu adresi aç: https://github.com/ahmetunaluzun/dost-masasi-surumler/releases/latest
+2. `Dost-Masasi-0.3.4.apk` dosyasına dokun, indir.
 3. Dosyayı açarken Android "bilinmeyen kaynaktan yükleme" izni isteyebilir; izin ver ve kur.
 4. Yeni sürüm çıkınca aynı adresten indirip üstüne kurabilirsin, verilerin korunur.
 
